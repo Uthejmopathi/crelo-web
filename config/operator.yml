@@ -15,7 +15,7 @@ address_lines:
   - "United States"
 
 # Set a real inbox you monitor before App Store / public launch.
-support_email: "REPLACE_SUPPORT_EMAIL@example.com"
+support_email: "support.creloapplications@gmail.com"
 
 # e.g. the State of Texas, United States — set when you choose a home jurisdiction.
 governing_law: "REPLACE_GOVERNING_LAW"
