@@ -52,7 +52,7 @@ privacy = [
     "#{product} is a collaboration platform only: it helps creators and brands discover each other, match, message and record collaborations. It is not a bank, escrow, payment processor, talent agency, employer or guarantor of any deal.",
     "#{product} is still under active development. Features and this Privacy Policy may change as we ship updates. We will revise the date below when we do.",
     "We do not sell your personal data. #{product} does not show advertising in the app and does not include third-party advertising or analytics tracking SDKs.",
-    "#{product} is for people aged 18 and over and is operated by #{legal}."),
+    "#{product} is for people aged 18 and over and is operated by #{legal}, an early-stage individual startup (not an incorporated company)."),
   section('Information you give us',
     'Account: email address, password (processed by our authentication provider; we do not store passwords in readable form), and name.',
     'Creator profile: alias, bio, category, country, rate range, platforms and audience bands, optional real name, contact email, time zone, pasted social profile or content links (for example Instagram, TikTok or YouTube URLs), captions, and portfolio descriptions.',
@@ -96,7 +96,8 @@ privacy = [
 terms = [
   section('Important notice',
     'These Terms are a product agreement for using Crelo. They are not legal advice. No website terms can eliminate every legal risk for an operator or an individual. Have qualified counsel review this document for your jurisdiction, entity structure, and insurance before you rely on it.',
-    "These Terms are between you and #{legal} (“we”, “us”, “Operator”). If you publish #{product} through a company, use that company as Operator. Operating solely as an individual can leave personal assets exposed; forming an appropriate entity and obtaining insurance are decisions for you and your counsel."),
+    "#{legal} is the operating name for #{product}. It is currently an early-stage individual startup and is not an incorporated company. Operator contact details may be updated as the project is organized.",
+    "These Terms are between you and #{legal} (“we”, “us”, “Operator”). Operating as an individual can leave personal assets exposed; forming an appropriate entity and obtaining insurance are decisions for the Operator and counsel."),
   section('Agreement',
     "By creating an account or using #{product} you confirm you are at least 18 and agree to these Terms, the Privacy Policy and the Community Guidelines. If you do not agree, do not use #{product}."),
   section('The service — collaboration platform only',
