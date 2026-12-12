@@ -21,7 +21,7 @@ support_email: "REPLACE_SUPPORT_EMAIL@example.com"
 governing_law: "REPLACE_GOVERNING_LAW"
 
 # Public site URL after GitHub Pages (no trailing slash), e.g. https://youruser.github.io/crelo-web
-public_base_url: "REPLACE_PUBLIC_BASE_URL"
+public_base_url: "https://uthejmopathi.github.io/crelo-web"
 
 # Optional App Store / Play Store links (leave blank until live)
 ios_app_url: ""
