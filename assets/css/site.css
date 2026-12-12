@@ -152,12 +152,12 @@ button:focus-visible {
 /* ---------- Hero (one composition) ---------- */
 .hero {
   position: relative;
-  min-height: min(92vh, 820px);
+  min-height: min(78vh, 640px);
   display: grid;
-  align-items: end;
+  align-items: center;
   color: var(--hero-ink);
   background:
-    linear-gradient(180deg, transparent 20%, color-mix(in srgb, var(--hero) 88%, #000) 100%),
+    linear-gradient(180deg, transparent 10%, color-mix(in srgb, var(--hero) 82%, #000) 100%),
     linear-gradient(120deg, #2a2d28 0%, #1e211d 45%, #3a342c 100%);
   overflow: hidden;
 }
@@ -165,10 +165,11 @@ button:focus-visible {
 .hero::before {
   content: "";
   position: absolute;
+  z-index: 0;
   inset: -20% 20% auto -10%;
   height: 70%;
   background:
-    radial-gradient(closest-side, color-mix(in srgb, var(--sand) 28%, transparent), transparent 70%);
+    radial-gradient(closest-side, rgba(227, 220, 203, 0.22), transparent 70%);
   animation: drift 14s var(--ease) infinite alternate;
   pointer-events: none;
 }
@@ -176,12 +177,13 @@ button:focus-visible {
 .hero::after {
   content: "";
   position: absolute;
+  z-index: 0;
   right: -8%;
   bottom: 8%;
   width: min(48vw, 420px);
   aspect-ratio: 1;
   border-radius: 50%;
-  border: 1px solid color-mix(in srgb, var(--hero-ink) 18%, transparent);
+  border: 1px solid rgba(245, 244, 240, 0.18);
   animation: pulse 8s var(--ease) infinite;
   pointer-events: none;
 }
@@ -201,33 +203,44 @@ button:focus-visible {
 
 .hero-inner {
   position: relative;
-  z-index: 1;
-  padding: 7rem 0 4.5rem;
+  z-index: 2;
+  padding: 5.5rem 0 4rem;
   max-width: 40rem;
 }
 
 .hero .brand-mark {
   font-family: var(--font-display);
-  font-size: clamp(3.4rem, 9vw, 5.6rem);
+  font-size: clamp(3.2rem, 8vw, 4.8rem);
   line-height: 0.95;
   letter-spacing: -0.045em;
   margin: 0 0 1rem;
-  animation: rise 0.9s var(--ease) both;
+  color: #f5f4f0;
 }
 
 .hero .lede {
   margin: 0 0 1.75rem;
   font-size: 1.15rem;
-  color: color-mix(in srgb, var(--hero-ink) 82%, transparent);
+  color: rgba(245, 244, 240, 0.86);
   max-width: 28rem;
-  animation: rise 0.9s var(--ease) 0.12s both;
 }
 
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
-  animation: rise 0.9s var(--ease) 0.22s both;
+}
+
+/* Light CTAs on the dark hero (default .btn-primary is charcoal-on-charcoal here). */
+.hero .btn-primary {
+  background: #f5f4f0;
+  color: #242723;
+}
+.hero .btn-ghost {
+  border-color: rgba(245, 244, 240, 0.4);
+  color: #f5f4f0;
+}
+.hero .btn-ghost:hover {
+  background: rgba(245, 244, 240, 0.12);
 }
 
 /* ---------- Sections ---------- */
