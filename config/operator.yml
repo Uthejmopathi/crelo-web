@@ -1,0 +1,25 @@
+# Fill every REPLACE_ value before publishing. This drives the legal pages and footer.
+# Have a lawyer review the generated pages. This project is not legal advice.
+
+product_name: "Crelo"
+tagline: "Create. Connect. Grow."
+
+# Legal entity that publishes Crelo (LLC / company name preferred over a personal name).
+legal_name: "REPLACE_LEGAL_NAME"
+
+# If you operate as an individual while forming a company, keep legal_name as your legal name
+# for now, then switch to the LLC name once formed. Terms cannot remove all personal risk.
+address_lines:
+  - "REPLACE_STREET_OR_PO_BOX"
+  - "REPLACE_CITY_STATE_POSTAL"
+  - "REPLACE_COUNTRY"
+
+support_email: "REPLACE_SUPPORT_EMAIL@example.com"
+governing_law: "REPLACE_GOVERNING_LAW"  # e.g. the State of Delaware, United States
+
+# Public site URL after GitHub Pages (no trailing slash), e.g. https://youruser.github.io/crelo-web
+public_base_url: "REPLACE_PUBLIC_BASE_URL"
+
+# Optional App Store / Play Store links (leave blank until live)
+ios_app_url: ""
+android_app_url: ""
