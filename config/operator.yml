@@ -18,7 +18,7 @@ address_lines:
 support_email: "support.creloapplications@gmail.com"
 
 # e.g. the State of Texas, United States — set when you choose a home jurisdiction.
-governing_law: "REPLACE_GOVERNING_LAW"
+governing_law: "the State of Texas, United States"
 
 # Public site URL after GitHub Pages (no trailing slash), e.g. https://youruser.github.io/crelo-web
 public_base_url: "https://uthejmopathi.github.io/crelo-web"
